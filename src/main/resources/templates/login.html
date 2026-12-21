@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr" xmlns:th="http://www.thymeleaf.org">
-<head><meta charset="UTF-8"><title>Connexion</title></head>
+<head><meta charset="UTF-8"><title>Connexion</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"></head>
 <body>
     <h2>Connexion</h2>
     <p th:if="${param.error}">Échec de l'authentification. Veuillez réessayer.</p>
