@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Connexion</title></head>
+<body>
+    <h2>Connexion</h2>
+    <p th:if="${param.error}">Échec de l'authentification. Veuillez réessayer.</p>
+    <a th:href="@{/oauth2/authorization/google}">Se connecter avec Google</a>
+</body>
+</html>
